@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Warisan Negeri Perak</title>
+<style>
+  body {font-family: Arial, sans-serif; margin:0; padding:0; text-align:center;}
+  header {background:#f0f0f0; padding:20px;}
+  iframe {width:100%; height:700px; border:none;}
+  footer {background:#f0f0f0; padding:10px; font-size:13px;}
+</style>
+</head>
+<body>
+  <header>
+    <h1>PETA TEMPAT WARISAN NEGERI PERAK</h1>
+    <p>19 heritage sites in Perak for tourism and educational purposes.</p>
+  </header>
+
+  <!-- Paste your uMap link below -->
+  <iframe src="https://umap.openstreetmap.fr/en/map/interactive-map_1300488"></iframe>
+
+  <footer>© 2025 Peta Warisan Perak | Created by Yalini (Politeknik Ungku Omar)</footer>
+</body>
+</html>
